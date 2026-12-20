@@ -21,9 +21,9 @@ const timelineData = [
       "en": "SUPPRESSION"
     },
     "title": {
-      "zh": "\"娘炮文化\"整治三週年",
-      "zh-cn": "\"娘炮文化\"整治三周年",
-      "en": "3 Years of \"Sissy Culture\" Crackdown"
+      "zh": "\"娘炮文化\"整治近五年",
+      "zh-cn": "\"娘炮文化\"整治近五年",
+      "en": "Nearly 5 Years of \"Sissy Culture\" Crackdown"
     },
     "titleClass": "gradient-now",
     "summary": {
@@ -211,7 +211,7 @@ const timelineData = [
     "era": "era-mid",
     "side": "left",
     "delay": 0.6,
-    "date": "2014.07",
+    "date": "2014.12",
     "region": "BEIJING",
     "tag": {
       "zh": "案例",

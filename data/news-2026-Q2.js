@@ -3,6 +3,118 @@
 // 無法找到對應原始報道,確認為早期測試條目,已刪除。中國板塊以可溯源條目替補(見 2025-Q3)。
 window.newsData = (window.newsData || []).concat([
   {
+    "id": 260626,
+    "cat": "news",
+    "country": "hk",
+    "date": "2026-06-25",
+    "urgent": false,
+    "source": {
+      "en": "Human Rights Watch",
+      "zh": "人權觀察",
+      "zh-cn": "人权观察"
+    },
+    "title": {
+      "en": "Pink Dot Hong Kong Cancels Its Annual Outdoor Carnival for the Second Year Running",
+      "zh": "香港一點粉紅（Pink Dot HK）連續第二年取消年度戶外嘉年華",
+      "zh-cn": "香港一点粉红（Pink Dot HK）连续第二年取消年度户外嘉年华"
+    },
+    "summary": {
+      "en": "Pink Dot Hong Kong, which has run outdoor LGBT carnivals and concerts since 2014, cancelled its annual event planned for June 2026 for the second year in a row, with venue management citing \"licensing issues.\" Human Rights Watch notes that public LGBT events in Hong Kong have faced growing scrutiny since June 2020.",
+      "zh": "自2014年起舉辦LGBT社群戶外嘉年華暨音樂會的「香港一點粉紅」，原定2026年6月舉行的年度活動連續第二年取消，場地管理方以「牌照問題」為由。人權觀察指出，香港的LGBT公開活動在2020年6月之後面臨日益嚴厲的審視。",
+      "zh-cn": "自2014年起举办LGBT社群户外嘉年华暨音乐会的「香港一点粉红」，原定2026年6月举行的年度活动连续第二年取消，场地管理方以「牌照问题」为由。人权观察指出，香港的LGBT公开活动在2020年6月之后面临日益严厉的审视。"
+    },
+    "full": {
+      "en": "[What happened] A Human Rights Watch report of 2026-06-25 notes that Pink Dot Hong Kong, which has organized outdoor LGBT carnivals and concerts since 2014, cancelled its annual event planned for June 2026 for the second year in a row, with venue management citing \"licensing issues.\" The report says such public events were commonplace in Hong Kong before Beijing's sweeping crackdown on rights in the city in June 2020.\n\n[What this means] Large, public LGBT gatherings are increasingly hard to hold in Hong Kong. This does not mean taking part in community activities is illegal, but events may be cancelled at short notice or move indoors and shrink.\n\n[What you can do] Follow organizers' official channels to confirm whether events go ahead; if you need support, see this site's Emergency › Community Orgs board.\n\n[Source] Human Rights Watch, \"China: Social Media, Films Censored Around Pride Month,\" 2026-06-25.",
+      "zh": "【發生了什麼】人權觀察2026年6月25日的報告提到：「香港一點粉紅」（Pink Dot HK）自2014年起主辦LGBT社群戶外嘉年華暨音樂會，原定於2026年6月舉行的年度活動已連續第二年取消，理由是場地管理方稱有「牌照問題」。報告指出，在2020年6月北京全面打壓香港人權之前，這類公開活動在香港原本相當常見。\n\n【對你意味著什麼】大型公開的LGBT聚會在香港越來越難舉辦。這並不代表參與社群活動違法，但活動可能臨時取消或改為室內、小規模形式。\n\n【可以做什麼】關注主辦方的官方渠道，以確認活動是否如期舉行；需要支援的話，可參考本站「緊急資源 › 社群組織」。\n\n【信源】人權觀察〈中國：社交媒體、電影審查籠罩同志驕傲月〉，2026-06-25。",
+      "zh-cn": "【发生了什么】人权观察2026年6月25日的报告提到：「香港一点粉红」（Pink Dot HK）自2014年起主办LGBT社群户外嘉年华暨音乐会，原定于2026年6月举行的年度活动已连续第二年取消，理由是场地管理方称有「牌照问题」。报告指出，在2020年6月北京全面打压香港人权之前，这类公开活动在香港原本相当常见。\n\n【对你意味着什么】大型公开的LGBT聚会在香港越来越难举办。这并不代表参与社群活动违法，但活动可能临时取消或改为室内、小规模形式。\n\n【可以做什么】关注主办方的官方渠道，以确认活动是否如期举行；需要支援的话，可参考本站「紧急资源 › 社群组织」。\n\n【信源】人权观察〈中国：社交媒体、电影审查笼罩同志骄傲月〉，2026-06-25。"
+    },
+    "tags": [
+      {
+        "t": {
+          "en": "🇭🇰 Hong Kong",
+          "zh": "🇭🇰 香港",
+          "zh-cn": "🇭🇰 香港"
+        },
+        "c": "ct-cn"
+      },
+      {
+        "t": {
+          "en": "⚠️ Suppression",
+          "zh": "⚠️ 打壓",
+          "zh-cn": "⚠️ 打压"
+        },
+        "c": "ct-urgent"
+      },
+      {
+        "t": {
+          "en": "🗓 Event",
+          "zh": "🗓 活動",
+          "zh-cn": "🗓 活动"
+        },
+        "c": "ct-event"
+      }
+    ],
+    "color": "var(--glass-violet)",
+    "url": "https://www.hrw.org/zh-hant/news/2026/06/25/china-social-media-films-censored-around-pride-month",
+    "sub": "zh-sphere"
+  },
+  {
+    "id": 260625,
+    "cat": "news",
+    "country": "cn",
+    "date": "2026-06-25",
+    "urgent": false,
+    "source": {
+      "en": "Human Rights Watch",
+      "zh": "人權觀察",
+      "zh-cn": "人权观察"
+    },
+    "title": {
+      "en": "Around Pride Month: Supreme Court Office Responds to Anti-Discrimination Petition, WeChat Bans Accounts That Reported It; Beijing Rainbow Run and Film Screenings Obstructed",
+      "zh": "驕傲月前後：最高法回應反歧視聯署，報導公眾號隨即被封；北京彩虹跑、電影放映受阻",
+      "zh-cn": "骄傲月前后：最高法回应反歧视联署，报导公众号随即被封；北京彩虹跑、电影放映受阻"
+    },
+    "summary": {
+      "en": "Human Rights Watch reported on 2026-06-25 that in May 2026 the Research Office of China's Supreme People's Court responded to an online petition calling for a legal ban on discrimination based on sexual orientation, gender identity and gender expression. The response is not legally binding, but advocates saw it as the first time China's judiciary had acknowledged the issue; WeChat then suspended several LGBT accounts that reported it. During Pride Month, police pressured a Rainbow Run hosted by the Finnish embassy, and the French cultural centre in Beijing cancelled LGBT film screenings.",
+      "zh": "人權觀察6月25日報告：2026年5月，最高人民法院研究室回覆一份要求依法禁止基於性傾向、性別認同和性別表達歧視的網絡聯署。回覆沒有法律拘束力，但被視為中國司法機關首次正面回應此議題；隨後微信封禁多個報導此事的LGBT公眾號。驕傲月期間，芬蘭大使館主辦的彩虹跑遭警方施壓，北京法國文化中心取消LGBT電影放映。",
+      "zh-cn": "人权观察6月25日报告：2026年5月，最高人民法院研究室回复一份要求依法禁止基于性倾向、性别认同和性别表达歧视的网络联署。回复没有法律拘束力，但被视为中国司法机关首次正面回应此议题；随后微信封禁多个报导此事的LGBT公众号。骄傲月期间，芬兰大使馆主办的彩虹跑遭警方施压，北京法国文化中心取消LGBT电影放映。"
+    },
+    "full": {
+      "en": "[What happened] According to a Human Rights Watch (HRW) report published on 2026-06-25:\n• May: the Research Office of the Supreme People's Court responded to an online petition calling for a legal ban on discrimination based on sexual orientation, gender identity and gender expression. The response has no binding legal force, but advocates saw it as the first time China's judiciary had acknowledged the issue. WeChat then suspended several LGBT-themed public accounts that had reported on it.\n• June 17: WeChat suspended the account of the Beijing Rainbow Violence Termination Center, which supports LGBT survivors of gender-based violence; the platform said only that the account had violated rules.\n• May 29–30: police phoned the organizers of a Rainbow Run hosted by the Finnish embassy as part of the EU's Beijing Diversity Week, calling it \"against Chinese culture\"; on race day authorities tried to stop some runners leaving the embassy and filmed participating diplomats; two drag performers invited to the event were questioned in a hotel room for nearly seven hours.\n• June 6–7: LGBT-themed film screenings at the French cultural centre in Beijing were cancelled after police visits.\n\n[What this means] The court office's statement did not change the law: China still has no explicit legal ban on discrimination based on sexual orientation or gender identity, and same-sex relationships are not legally recognized. Accounts that report or share such news risk suspension, and events linked to foreign embassies or cultural institutions face closer scrutiny.\n\n[What you can do] Watch for last-minute notices from organizers before attending in-person events; keep separate backups of important information and contacts in case an account is suddenly suspended; limit personal details on public platforms. See this site's Safety Tools board.\n\n[Source] Human Rights Watch, \"China: Social Media, Films Censored Around Pride Month,\" 2026-06-25.",
+      "zh": "【發生了什麼】據人權觀察（HRW）2026年6月25日發布的報告：\n・5月：最高人民法院研究室回覆一份網絡聯署，聯署要求依法禁止基於性傾向、性別認同和性別表達的歧視。回覆沒有法律拘束力，但被倡議者視為中國司法機關首次正面回應這個議題。其後，微信封禁了多個報導此事的LGBT主題公眾號。\n・6月17日：微信封禁北京彩虹暴力終結所的公眾號「鎮鎮的彩虹」，該機構為遭受性別暴力的LGBT人士提供支援；平台只稱帳號違規，未說明原因。\n・5月29日至30日：芬蘭大使館主辦、屬歐盟「北京多元週」一部分的彩虹跑，警方事前致電主辦方，稱活動「違背中國文化」；比賽當天，當局試圖阻止部分跑者離開大使館，並跟拍參賽的外交官；兩名受邀出席的變裝藝人被帶到酒店房間盤問近七小時。\n・6月6日至7日：北京法國文化中心原定放映的LGBT題材電影，在警方到訪後取消。\n\n【對你意味著什麼】司法機關的表態沒有改變法律：中國至今沒有明確禁止性傾向和性別認同歧視的法律條文，同性伴侶關係也不受法律承認。報導、轉發相關消息的帳號可能被封，與外國使館或文化機構相關的活動也受到更多關注。\n\n【可以做什麼】參加線下活動前留意主辦方的臨時通知；重要資料和聯絡方式另行備份，以防帳號突然被封；在公開平台減少暴露個人資料。可參考本站「安全工具」板塊。\n\n【信源】人權觀察〈中國：社交媒體、電影審查籠罩同志驕傲月〉，2026-06-25。",
+      "zh-cn": "【发生了什么】据人权观察（HRW）2026年6月25日发布的报告：\n・5月：最高人民法院研究室回复一份网络联署，联署要求依法禁止基于性倾向、性别认同和性别表达的歧视。回复没有法律拘束力，但被倡议者视为中国司法机关首次正面回应这个议题。其后，微信封禁了多个报导此事的LGBT主题公众号。\n・6月17日：微信封禁北京彩虹暴力终结所的公众号「镇镇的彩虹」，该机构为遭受性别暴力的LGBT人士提供支援；平台只称帐号违规，未说明原因。\n・5月29日至30日：芬兰大使馆主办、属欧盟「北京多元周」一部分的彩虹跑，警方事前致电主办方，称活动「违背中国文化」；比赛当天，当局试图阻止部分跑者离开大使馆，并跟拍参赛的外交官；两名受邀出席的变装艺人被带到酒店房间盘问近七小时。\n・6月6日至7日：北京法国文化中心原定放映的LGBT题材电影，在警方到访后取消。\n\n【对你意味着什么】司法机关的表态没有改变法律：中国至今没有明确禁止性倾向和性别认同歧视的法律条文，同性伴侣关系也不受法律承认。报导、转发相关消息的帐号可能被封，与外国使馆或文化机构相关的活动也受到更多关注。\n\n【可以做什么】参加线下活动前留意主办方的临时通知；重要资料和联络方式另行备份，以防帐号突然被封；在公开平台减少暴露个人资料。可参考本站「安全工具」板块。\n\n【信源】人权观察〈中国：社交媒体、电影审查笼罩同志骄傲月〉，2026-06-25。"
+    },
+    "tags": [
+      {
+        "t": {
+          "en": "🇨🇳 China",
+          "zh": "🇨🇳 中國",
+          "zh-cn": "🇨🇳 中国"
+        },
+        "c": "ct-cn"
+      },
+      {
+        "t": {
+          "en": "⚠️ Suppression",
+          "zh": "⚠️ 打壓",
+          "zh-cn": "⚠️ 打压"
+        },
+        "c": "ct-urgent"
+      },
+      {
+        "t": {
+          "en": "🚫 Censored",
+          "zh": "🚫 受審查",
+          "zh-cn": "🚫 受审查"
+        },
+        "c": "ct-ban"
+      }
+    ],
+    "color": "var(--glass-orange)",
+    "url": "https://www.hrw.org/zh-hant/news/2026/06/25/china-social-media-films-censored-around-pride-month",
+    "sub": "zh-sphere"
+  },
+  {
     "id": 260429,
     "cat": "news",
     "country": "us",

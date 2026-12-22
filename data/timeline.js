@@ -1,4 +1,5 @@
 // Mosaic 時間軸數據
+// target:按鈕要打開的檔案庫條目 id;沒有 target 的節點不顯示按鈕
 const timelineData = [
   {
     "type": "divider",
@@ -14,6 +15,7 @@ const timelineData = [
     "side": "right",
     "delay": 0.1,
     "date": "2026.05",
+    "target": 20210902,
     "region": "CHINA",
     "tag": {
       "zh": "壓制",
@@ -64,6 +66,7 @@ const timelineData = [
     "side": "right",
     "delay": 0.3,
     "date": "2023.05",
+    "target": 20230515,
     "region": "BEIJING",
     "tag": {
       "zh": "里程碑",
@@ -92,6 +95,7 @@ const timelineData = [
     "side": "left",
     "delay": 0.35,
     "date": "2021.11",
+    "target": 20211108,
     "region": "CHINA",
     "tag": {
       "zh": "里程碑",
@@ -120,6 +124,7 @@ const timelineData = [
     "side": "right",
     "delay": 0.45,
     "date": "2021.09",
+    "target": 20210902,
     "region": "CHINA",
     "tag": {
       "zh": "政策",
@@ -148,6 +153,7 @@ const timelineData = [
     "side": "left",
     "delay": 0.5,
     "date": "2020.08",
+    "target": 20200813,
     "region": "SHANGHAI",
     "tag": {
       "zh": "里程碑",
@@ -184,6 +190,7 @@ const timelineData = [
     "side": "right",
     "delay": 0.5,
     "date": "2019.05.17",
+    "target": 20190517,
     "region": "TAIWAN",
     "tag": {
       "zh": "里程碑",
@@ -212,6 +219,7 @@ const timelineData = [
     "side": "left",
     "delay": 0.6,
     "date": "2014.12",
+    "target": 20141219,
     "region": "BEIJING",
     "tag": {
       "zh": "案例",
@@ -261,6 +269,7 @@ const timelineData = [
     "side": "right",
     "delay": 0.7,
     "date": "2001.04.20",
+    "target": 20010420,
     "region": "CHINA",
     "tag": {
       "zh": "里程碑",
@@ -289,6 +298,7 @@ const timelineData = [
     "side": "left",
     "delay": 0.8,
     "date": "1997.10.01",
+    "target": 19971001,
     "region": "CHINA",
     "tag": {
       "zh": "法律",

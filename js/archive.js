@@ -96,4 +96,7 @@ window.addEventListener('popstate',e=>{if(currentRecipePage===0)return;if(e.stat
   const _tn=document.querySelector('.board-tab[data-tab-cat="news"]');if(_tn)_tn.classList.add('active');
   // applyLang 會一併處理:界面標籤翻譯、日期、引言、免責聲明、佔位符與 renderCards
   applyDefaultRange();applyLang();checkRecipeMode();
+  // ── 從時間之樹點進來:archive.html#item-<id> 直接打開那一則(偽裝模式中不打開) ──
+  const _hm=window.location.hash.match(/^#item-(\d+)$/);
+  if(_hm&&currentRecipePage===0){const _it=items.find(i=>String(i.id)===_hm[1]);window.history.replaceState(null,'',window.location.pathname);if(_it)openPanel(_it);}
 })();

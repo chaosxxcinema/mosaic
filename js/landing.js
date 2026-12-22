@@ -77,6 +77,11 @@ function renderTree() {
       const summary = item.summary[lang] || item.summary.zh;
       const titleClass = item.titleClass ? ` ${item.titleClass}` : '';
 
+      // 有對應的檔案庫條目才顯示按鈕,避免點了沒反應
+      const action = (item.target && item.action)
+        ? `<a class="card-action" href="archive.html#item-${item.target}">${item.action[lang] || item.action.zh} →</a>`
+        : '';
+
       container.innerHTML += `
         <div class="event-node ${item.side} ${item.era}" data-delay="${item.delay}">
           <div class="node-dot"></div>
@@ -89,6 +94,7 @@ function renderTree() {
             </div>
             <h3 class="card-title${titleClass}">${title}</h3>
             <p class="card-summary">${summary}</p>
+            ${action}
           </div>
         </div>`;
     }

@@ -29,9 +29,9 @@ const timelineData = [
     },
     "titleClass": "gradient-now",
     "summary": {
-      "zh": "從 2021 年廣電總局發出的一紙通知開始，男性氣質審查已成為日常。回顧整治期間消失的劇集、被下架的演員，以及那些在審查中誕生的隱秘語言。",
-      "zh-cn": "从 2021 年广电总局发出的一纸通知开始，男性气质审查已成为日常。回顾整治期间消失的剧集、被下架的演员，以及那些在审查中诞生的隐秘语言。",
-      "en": "Since the 2021 NRTA directive, masculine presentation policing has become normalized. A review of erased dramas, deplatformed celebrities, and coded language born from censorship."
+      "zh": "從 2021 年廣電總局發出的一紙通知開始，男性氣質審查已成為日常。",
+      "zh-cn": "从 2021 年广电总局发出的一纸通知开始，男性气质审查已成为日常。",
+      "en": "Since the 2021 NRTA directive, masculine presentation policing has become normalized."
     },
     "action": {
       "zh": "閱讀",
@@ -79,9 +79,9 @@ const timelineData = [
       "en": "Beijing LGBT Center Permanently Closes"
     },
     "summary": {
-      "zh": "運營 15 年的中國最大 LGBTQ+ 倡導組織宣告關閉。創辦人的最後信件、員工與志願者的口述歷史，以及一個時代的終結。",
-      "zh-cn": "运营 15 年的中国最大 LGBTQ+ 倡导组织宣告关闭。创办人的最后信件、员工与志愿者的口述历史，以及一个时代的终结。",
-      "en": "China's largest LGBTQ+ advocacy org, operating 15 years, announces closure. Final letters, oral histories, and the end of an era."
+      "zh": "成立於 2008 年的北京同志中心（北同文化）發布聲明，「因不可抗力」終止運營。十五年的社群服務，一個時代的終結。",
+      "zh-cn": "成立于 2008 年的北京同志中心（北同文化）发布声明，「因不可抗力」终止运营。十五年的社群服务，一个时代的终结。",
+      "en": "Founded in 2008, the Beijing LGBT Center announced it was ceasing operations due to 'force majeure.' Fifteen years of community services, and the end of an era."
     },
     "action": {
       "zh": "深度檔案",
@@ -166,9 +166,9 @@ const timelineData = [
       "en": "ShanghaiPRIDE Shuts Down"
     },
     "summary": {
-      "zh": "連續舉辦 12 年、由志願者支撐的中國大陸唯一驕傲節宣布停辦，組織者只留下一句「壓力已經大到不行」。騎行、影展、論壇——一座城市公開慶祝過的所有方式，自此轉入沉默。",
-      "zh-cn": "连续举办 12 年、由志愿者支撑的中国大陆唯一骄傲节宣布停办，组织者只留下一句「压力已经大到不行」。骑行、影展、论坛——一座城市公开庆祝过的所有方式，自此转入沉默。",
-      "en": "After 12 consecutive years, mainland China's only Pride festival — entirely volunteer-run — announced its end; organizers said only that 'the pressure became unbearable.' Rides, film screenings, forums: every way a city had celebrated openly fell silent."
+      "zh": "連續舉辦 12 年、由志願者支撐的上海驕傲節宣布停辦，官方公告沒有說明原因；一位資深志願者向媒體說，「壓力已經大到不行」。騎行、影展、論壇——一座城市公開慶祝過的所有方式，自此轉入沉默。",
+      "zh-cn": "连续举办 12 年、由志愿者支撑的上海骄傲节宣布停办，官方公告没有说明原因；一位资深志愿者向媒体说，「压力已经大到不行」。骑行、影展、论坛——一座城市公开庆祝过的所有方式，自此转入沉默。",
+      "en": "After 12 consecutive years, the volunteer-run ShanghaiPRIDE announced its end without giving a reason; a longtime volunteer told the media 'the pressure became unbearable.' Rides, film screenings, forums: every way a city had celebrated openly fell silent."
     },
     "action": {
       "zh": "閱讀",
@@ -240,19 +240,6 @@ const timelineData = [
       "zh": "判例詳情",
       "zh-cn": "判例详情",
       "en": "CASE DETAILS"
-    }
-  },
-  {
-    "type": "quote",
-    "text": {
-      "zh": "\"我們以為門開了，<br>結果只是窗縫透進的光。\"",
-      "zh-cn": "\"我们以为门开了，<br>结果只是窗缝透进的光。\"",
-      "en": "\"We thought the door had opened.<br>It was only light through a crack in the window.\""
-    },
-    "cite": {
-      "zh": "— 一位北京志願者，2024",
-      "zh-cn": "— 一位北京志愿者，2024",
-      "en": "— A Beijing volunteer, 2024"
     }
   },
   {

@@ -1,0 +1,8 @@
+{
+  // Mosaic：純靜態檔案，整個倉庫就是網站（不發佈的檔案列在 .assetsignore）
+  "name": "mosaic",
+  "compatibility_date": "2025-10-01",
+  "assets": {
+    "directory": "./"
+  }
+}
